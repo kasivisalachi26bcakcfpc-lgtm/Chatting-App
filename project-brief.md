@@ -1,20 +1,15 @@
-<<<<<<< HEAD
-# React + Vite
+# ChatWave
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**ChatWave** is a lightweight messaging app for quick study discussions and project collaboration. Users are college students and friends who want a simple, distraction-free way to stay connected. It focuses on fast text messaging without cluttered features.
+---
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Feature 1: Messaging Workspace
+Clean chat screen with message input, timestamps, and instant send/receive view.
 
-## React Compiler
+### Feature 2: Home & Discovery
+Home screen with recent chat list, contact search, and unread message indicators.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
-=======
-# Chatting-App
->>>>>>> f3f385621546fba8adabc4ef7925c27d976dfd93
+### Feature 3: Group Study Rooms
+Simple group chats with a room name, member list, and pinned notes/links for assignments and exam prep.
